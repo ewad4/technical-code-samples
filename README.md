@@ -1,4 +1,4 @@
-# NOVA DIGITAL LAB — Technical Code Samples
+# NOVA NEXUS — Technical Code Samples
 
 Prepared for technical review by Stellar Web Solutions.
 
